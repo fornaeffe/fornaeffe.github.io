@@ -13,6 +13,8 @@ e/o interessanti anche per qualcun altro.
 
 Tabellone segnapunti (pensato per essere usato in classe sulla digital board).
 
+![Screenshot di Scoreboard]({{ '/assets/apps/scoreboard.jpg' | relative_url }})
+
 ## Respirazione cellulare
 
 [https://fornaeffe.github.io/respirazione-cellulare/](https://fornaeffe.github.io/respirazione-cellulare/)
@@ -20,11 +22,15 @@ Tabellone segnapunti (pensato per essere usato in classe sulla digital board).
 Gioco didattico sulla respirazione cellulare (pensato per essere usato in classe
 sulla digital board).
 
+![Screenshot di Respirazione cellulare]({{ '/assets/apps/respirazione-cellulare.jpg' | relative_url }})
+
 ## Lemon battery
 
 [https://fornaeffe.github.io/lemon-battery/](https://fornaeffe.github.io/lemon-battery/)
 
 Simulazione di una pila al limone
+
+![Screenshot di Lemon battery]({{ '/assets/apps/lemon-battery.jpg' | relative_url }})
 
 ## Eclipse
 
@@ -32,11 +38,15 @@ Simulazione di una pila al limone
 
 Simulatore di eclissi
 
+![Screenshot di Eclipse]({{ '/assets/apps/eclipse.jpg' | relative_url }})
+
 ## Seasons
 
 [https://fornaeffe.github.io/seasons/](https://fornaeffe.github.io/seasons/)
 
 Visualizzazione 3D della Terra illuminata dal Sole
+
+![Screenshot di Seasons]({{ '/assets/apps/seasons.jpg' | relative_url }})
 
 ## Osmosis
 
@@ -44,11 +54,15 @@ Visualizzazione 3D della Terra illuminata dal Sole
 
 Simulatore di osmosi
 
+![Screenshot di Osmosis]({{ '/assets/apps/osmosis.jpg' | relative_url }})
+
 ## Cloud
 
 [https://fornaeffe.github.io/cloud/](https://fornaeffe.github.io/cloud/)
 
 Simulazione della formazione di nuvole per convezione
+
+![Screenshot di Cloud]({{ '/assets/apps/cloud.jpg' | relative_url }})
 
 ## Verifiche - estensione per VSCode
 
@@ -90,14 +104,18 @@ pixel e rapporti di dimensioni nella pagina web mostrata.
 
 [https://fornaeffe.github.io/rare-species-map/](https://fornaeffe.github.io/rare-species-map/)
 
-Mappa che mostra dove gli utenti di [iNaturalis](https://www.inaturalist.org/)
+Mappa che mostra dove gli utenti di [iNaturalist](https://www.inaturalist.org/)
 osservano le specie più rare.
+
+![Screenshot di Rare species map]({{ '/assets/apps/rare-species-map.jpg' | relative_url }})
 
 ## Elezioni
 
 [https://fornaeffe.github.io/elezioni/](https://fornaeffe.github.io/elezioni/)
 
 Simulatore per le elezioni politiche e regionali
+
+![Screenshot di Elezioni]({{ '/assets/apps/elezioni.jpg' | relative_url }})
 
 
 
