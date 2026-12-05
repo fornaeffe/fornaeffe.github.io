@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /sitemap.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for page in site.pages %}{% if page.url != "/sitemap.xml" and page.url != "/404.html" and page.url != "/googled1b630d173f56446.html" and page.sitemap != false %}
+  <url>
+    <loc>{{ page.url | absolute_url | xml_escape }}</loc>
+  </url>
+{% endif %}{% endfor %}{% for post in site.posts %}
+  <url>
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
+  </url>
+{% endfor %}{% for app in site.data.apps %}{% if app.sitemap %}
+  <url>
+    <loc>{{ app.url | xml_escape }}</loc>
+  </url>
+{% endif %}{% endfor %}
+</urlset>

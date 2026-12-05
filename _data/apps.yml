@@ -1,0 +1,95 @@
+- title: Scoreboard
+  url: https://fornaeffe.github.io/scoreboard/
+  description: >-
+    Tabellone segnapunti (pensato per essere usato in classe sulla digital board).
+  image: /assets/apps/scoreboard.jpg
+  sitemap: true
+
+- title: Respirazione cellulare
+  url: https://fornaeffe.github.io/respirazione-cellulare/
+  description: >-
+    Gioco didattico sulla respirazione cellulare (pensato per essere usato in classe
+    sulla digital board).
+  image: /assets/apps/respirazione-cellulare.jpg
+  sitemap: true
+
+- title: Lemon battery
+  url: https://fornaeffe.github.io/lemon-battery/
+  description: Simulazione di una pila al limone.
+  image: /assets/apps/lemon-battery.jpg
+  sitemap: true
+
+- title: Eclipse
+  url: https://fornaeffe.github.io/eclipse/
+  description: Simulatore di eclissi.
+  image: /assets/apps/eclipse.jpg
+  sitemap: true
+
+- title: Seasons
+  url: https://fornaeffe.github.io/seasons/
+  description: Visualizzazione 3D della Terra illuminata dal Sole.
+  image: /assets/apps/seasons.jpg
+  sitemap: true
+
+- title: Osmosis
+  url: https://fornaeffe.github.io/osmosis/
+  description: Simulatore di osmosi.
+  image: /assets/apps/osmosis.jpg
+  sitemap: true
+
+- title: Cloud
+  url: https://fornaeffe.github.io/cloud/
+  description: Simulazione della formazione di nuvole per convezione.
+  image: /assets/apps/cloud.jpg
+  sitemap: true
+
+- title: 2100
+  url: https://play2100.it/
+  description: >-
+    Gioco didattico sulla sostenibilità, realizzato insieme a Fabio Ziliani.
+
+- title: Verifiche - estensione per VSCode
+  url: https://github.com/fornaeffe/verifiche-vscode
+  description: >-
+    Un'estensione di VSCode per gestire un archivio di verifiche ed esercizi:
+    scrivo ogni esercizio (riutilizzabile in più verifiche) in un file Markdown,
+    compongo le verifiche indicando gli esercizi in un file YAML, e l'app mostra
+    l'anteprima della verifica in tempo reale, impaginata secondo lo stile definito
+    in un file css, e permette di esportare i pdf. Il tutto sfruttando VSCode come
+    editor e, volendo, versionando i file con git.
+
+- title: Shuffle studenti - estensione per Edge e Chrome
+  url: https://github.com/fornaeffe/shuffle-studenti
+  description: >-
+    Un'estensione per chromium (Edge e Chrome) da usare nel registro elettronico
+    ClasseViva di Spaggiari per sorteggiare casualmente uno studente o creare gruppi
+    casuali di studenti.
+
+- title: Ergonomic Whiteboard - estensione per Edge e Chrome
+  url: https://github.com/fornaeffe/ergonomic-whiteboard
+  description: >-
+    Un'estensione per chromium (Edge e Chrome) che blocca l'apertura del menù
+    contestuale di Microsoft Whiteboard quando è selezionata una penna o
+    l'evidenziatore, in modo da poter usare Whiteboard anche sulle digital board
+    Promethean che, a causa del modo in cui viene comunicato l'input tocco, causano
+    l'apertura incontrollata di menù contestuali mentre si scrive sulla digital board.
+
+- title: Screen ruler - estensione per Edge e Chrome
+  url: https://github.com/fornaeffe/screen_ruler
+  description: >-
+    Un'estensione per chromium (Edge e Chrome) che permette di misurare distanze
+    in pixel e rapporti di dimensioni nella pagina web mostrata.
+
+- title: Rare species map
+  url: https://fornaeffe.github.io/rare-species-map/
+  description: >-
+    Mappa che mostra dove gli utenti di [iNaturalist](https://www.inaturalist.org/)
+    osservano le specie più rare.
+  image: /assets/apps/rare-species-map.jpg
+  sitemap: true
+
+- title: Elezioni
+  url: https://fornaeffe.github.io/elezioni/
+  description: Simulatore per le elezioni politiche e regionali.
+  image: /assets/apps/elezioni.jpg
+  sitemap: true
