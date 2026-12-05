@@ -13,7 +13,7 @@ e/o interessanti anche per qualcun altro.
 
 Tabellone segnapunti (pensato per essere usato in classe sulla digital board).
 
-![Screenshot di Scoreboard]({{ '/assets/apps/scoreboard.jpg' | relative_url }})
+[![Screenshot di Scoreboard]({{ '/assets/apps/scoreboard.jpg' | relative_url }})](https://fornaeffe.github.io/scoreboard/)
 
 ## Respirazione cellulare
 
@@ -22,7 +22,7 @@ Tabellone segnapunti (pensato per essere usato in classe sulla digital board).
 Gioco didattico sulla respirazione cellulare (pensato per essere usato in classe
 sulla digital board).
 
-![Screenshot di Respirazione cellulare]({{ '/assets/apps/respirazione-cellulare.jpg' | relative_url }})
+[![Screenshot di Respirazione cellulare]({{ '/assets/apps/respirazione-cellulare.jpg' | relative_url }})](https://fornaeffe.github.io/respirazione-cellulare/)
 
 ## Lemon battery
 
@@ -30,7 +30,7 @@ sulla digital board).
 
 Simulazione di una pila al limone
 
-![Screenshot di Lemon battery]({{ '/assets/apps/lemon-battery.jpg' | relative_url }})
+[![Screenshot di Lemon battery]({{ '/assets/apps/lemon-battery.jpg' | relative_url }})](https://fornaeffe.github.io/lemon-battery/)
 
 ## Eclipse
 
@@ -38,7 +38,7 @@ Simulazione di una pila al limone
 
 Simulatore di eclissi
 
-![Screenshot di Eclipse]({{ '/assets/apps/eclipse.jpg' | relative_url }})
+[![Screenshot di Eclipse]({{ '/assets/apps/eclipse.jpg' | relative_url }})](https://fornaeffe.github.io/eclipse/)
 
 ## Seasons
 
@@ -46,7 +46,7 @@ Simulatore di eclissi
 
 Visualizzazione 3D della Terra illuminata dal Sole
 
-![Screenshot di Seasons]({{ '/assets/apps/seasons.jpg' | relative_url }})
+[![Screenshot di Seasons]({{ '/assets/apps/seasons.jpg' | relative_url }})](https://fornaeffe.github.io/seasons/)
 
 ## Osmosis
 
@@ -54,7 +54,7 @@ Visualizzazione 3D della Terra illuminata dal Sole
 
 Simulatore di osmosi
 
-![Screenshot di Osmosis]({{ '/assets/apps/osmosis.jpg' | relative_url }})
+[![Screenshot di Osmosis]({{ '/assets/apps/osmosis.jpg' | relative_url }})](https://fornaeffe.github.io/osmosis/)
 
 ## Cloud
 
@@ -62,7 +62,7 @@ Simulatore di osmosi
 
 Simulazione della formazione di nuvole per convezione
 
-![Screenshot di Cloud]({{ '/assets/apps/cloud.jpg' | relative_url }})
+[![Screenshot di Cloud]({{ '/assets/apps/cloud.jpg' | relative_url }})](https://fornaeffe.github.io/cloud/)
 
 ## Verifiche - estensione per VSCode
 
@@ -107,7 +107,7 @@ pixel e rapporti di dimensioni nella pagina web mostrata.
 Mappa che mostra dove gli utenti di [iNaturalist](https://www.inaturalist.org/)
 osservano le specie più rare.
 
-![Screenshot di Rare species map]({{ '/assets/apps/rare-species-map.jpg' | relative_url }})
+[![Screenshot di Rare species map]({{ '/assets/apps/rare-species-map.jpg' | relative_url }})](https://fornaeffe.github.io/rare-species-map/)
 
 ## Elezioni
 
@@ -115,7 +115,7 @@ osservano le specie più rare.
 
 Simulatore per le elezioni politiche e regionali
 
-![Screenshot di Elezioni]({{ '/assets/apps/elezioni.jpg' | relative_url }})
+[![Screenshot di Elezioni]({{ '/assets/apps/elezioni.jpg' | relative_url }})](https://fornaeffe.github.io/elezioni/)
 
 
 
