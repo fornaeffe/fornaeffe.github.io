@@ -58,6 +58,7 @@ plugins:
 
 header_pages:
   - lista.md
+  - apps.md
 
 show_excerpts: true
 # excerpt_separator: <!--more-->
