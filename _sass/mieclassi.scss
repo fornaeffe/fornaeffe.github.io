@@ -1,9 +1,12 @@
+@use "sass:math";
+@use "variables" as *;
+@use "mixins" as *;
 .figura {
-    margin-bottom: $spacing-unit / 2;
+    margin-bottom: math.div($spacing-unit, 2);
 }
 
 .fb-share-button {
-    margin-top: $spacing-unit / 2;
+    margin-top: math.div($spacing-unit, 2);
 }
 
 ul.pager { 
